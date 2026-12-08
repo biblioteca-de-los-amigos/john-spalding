@@ -12,7 +12,7 @@ ____
 [.centered]
 Lo siguiente es una compilación
 de tres cartas escritas por John Spalding el año previo a su muerte,
-sucedida a los 29 años, dirigida a los amados amigos y
+sucedida en el vigésimo noveno año de su vida, dirigidas a los amados amigos y
 compañeros profesantes del cristianismo, que entonces asistían a la
 Iglesia de Saint Giles, en Reading.
 
@@ -36,10 +36,9 @@ no fueran lo que aparentaban ser.
 Sin embargo, como yo deseaba fervientemente conocer la verdad,
 sin importar lo que me costara, sentí el hacha puesta a la raíz del árbol,
 y los hermosos edificios y las convincentes apariencias fueron conmovidas.
-Me percaté, de que el árbol debía primero ser hecho bueno,
-antes de que el fruto pudiera ser bueno.
-Una doctrina esencialmente diferente de la que había oído de los hombres, incluso,
-de los más estimados.
+Me percaté de que el árbol debía primero ser hecho bueno
+antes de que el fruto pudiera ser bueno: una doctrina esencialmente diferente
+de la que había oído de los hombres, incluso de los más estimados.
 Pues se me había enseñado que la liberación del pecado
 no debía ser esperada en esta vida,
 y había escuchado día tras día,
@@ -79,7 +78,7 @@ la muerte al pecado y el nuevo nacimiento para justicia, al nacer de nuevo no de
 ni de voluntad de carne, ni de hombre, sino de Dios?
 Porque nuestro bendito Señor dice: "`El que no naciere de nuevo,
 no puede entrar al reino de Dios.`"^
-footnote:[Juan 3:3]
+footnote:[Juan 3:3, 5]
 Un hombre puede saber al igual que Nicodemo, y libremente confesar,
 que Cristo es un maestro enviado por Dios;
 puede ser capaz de hablar mucho acerca de las doctrinas
@@ -119,8 +118,7 @@ Es reconocido que Pablo sintió esto alguna vez, pero ¿no dijo él después:
 los que no andan conforme a la carne, sino conforme al Espíritu`"^
 footnote:[Romanos 8:1]? ¿Acaso no dijo:
 "`La ley del Espíritu de vida en Cristo Jesús me ha librado de la ley del pecado,`"^
-footnote:[Romanos 8:2]
-y "`los que hemos muerto al pecado, ¿cómo viviremos aún en él?`"^
+footnote:[Romanos 8:2]? Y "`los que hemos muerto al pecado, ¿cómo viviremos aún en él?`"^
 footnote:[Romanos 6:2]
 ¿Acaso no dice de nuevo: "`Con Cristo estoy juntamente crucificado,
 y ya no vivo yo (no el yo natural ni pecaminoso), mas vive Cristo en mí`"^
@@ -150,9 +148,9 @@ si pudieran considerar a quién se oponen diciendo esto!
 ¿Acaso no deseaba Pablo que aquellos a quienes les estaba escribiendo
 se limpiaran "`de toda contaminación de carne y de espíritu,
 perfeccionando la santidad en el temor de Dios`"^
-footnote:[2 Corintios 7:1]? ¿No ora él que otros sean "`perfectos
+footnote:[2 Corintios 7:1]? ¿No ora él para que otros sean "`perfectos
 y completos en todo lo que Dios quiere`"^
-footnote:[Colosenses 4:12]? ¿No es lo que quiere decir este lenguaje claro y expreso?
+footnote:[Colosenses 4:12]? ¿Qué quiere decir este lenguaje claro y expreso?
 ¡Oh, la astucia de esa serpiente,
 que es capaz de razonar y discutir el verdadero significado! ¡Oh,
 el lamentable estado de los que están tan engañados por ella,
@@ -213,7 +211,7 @@ Y por lo que dice en la conclusión,
 es evidente que Él no se refiere a una justicia imaginaria y meramente imputada,
 como temo que muchos vanamente suponen,
 porque hace una comparación entre los que oyen y __hacen__ sus dichos,
-y los que oyen y no los hacen; estableciendo así plenamente, la posibilidad de hacerlos.
+y los que oyen y no los hacen; estableciendo así plenamente la posibilidad de hacerlos.
 
 Si se presta la debida atención a cada parte de ese sermón,
 creo que debe ser obvio que los que son el número feliz de los que no sólo oyen,
@@ -259,10 +257,10 @@ footnote:[Mateo 7:21]
 footnote:[Juan 13:17]
 Si una simple creencia en los sufrimientos, resurrección, etc.,
 de Cristo es suficiente para salvar,
-qué propósito tenían todos Sus discursos en los que
+¿qué propósito tenían todos Sus discursos en los que
 repetidamente insiste en la necesidad de regeneración,
-o de nacer de nuevo, lo cual, ciertamente implica algo más que un cambio de opinión,
-una persuasión del juicio y una reforma parcial.
+o de nacer de nuevo, lo cual ciertamente implica algo más que un cambio de opinión,
+una persuasión del juicio y una reforma parcial?
 Porque como Le dijo a Nicodemo: "`Lo que es nacido de la carne, carne es;
 y lo que es nacido del Espíritu, espíritu es.`"^
 footnote:[Juan 3:6]
@@ -280,7 +278,7 @@ Nuevamente, para confirmar esta grande y necesaria verdad de la libertad del pec
 Él les dice a Sus discípulos: "`Si vosotros permaneciereis en mi palabra,
 seréis verdaderamente mis discípulos; y conoceréis la verdad,
 y la verdad os hará libres.`"^
-footnote:[Juan 8:31]
+footnote:[Juan 8:31-32]
 Y para reprender sus ideas carnales de una libertad temporal y externa, añade:
 "`Todo aquel que hace pecado, esclavo es del pecado, así que, si el Hijo os libertare,
 seréis verdaderamente libres.`"^
@@ -302,9 +300,9 @@ no es difícil entender por qué las personas prefieren
 ser libres de __la culpa y del castigo__ del pecado,
 sin que el __poder__ del pecado sea sometido: Porque naturalmente amamos la facilidad;
 la facilidad a la que la cruz de Cristo se opone decididamente.
-La aplicación de la cruz es tan rigorosa, que es, en las propias palabras del Señor,
+La aplicación de la cruz es tan rigorosa que es, en las propias palabras del Señor,
 como amputar la mano derecha y sacar el ojo derecho.^
-footnote:[Mateo 6:29-30]
+footnote:[Mateo 5:29-30]
 Él dice una y otra vez, "`El que no lleva su cruz y viene en pos de mí,
 no puede ser mi discípulo.`"^
 footnote:[Lucas 14:27]
@@ -386,7 +384,7 @@ por más que intenten reconciliar una contradicción tan clara.
 Esta incompatibilidad no está limitada a una parte en particular del servicio,
 porque su presencia en la totalidad es igualmente obvia.
 Porque en un momento,
-se escuchan a las personas confesando sus propios pecados y maldades,
+se escucha a las personas confesando sus propios pecados y maldades,
 y poco después son llamadas a dirigirse al Altísimo con corazones puros, humildes,
 penitentes y obedientes.
 En un momento admiten haber errado y haberse extraviado como ovejas perdidas,
@@ -394,7 +392,7 @@ pero luego declaran que mostrarán su alabanza no sólo con sus labios, sino con
 rindiéndose al servicio del Señor y caminando delante de Él en santidad
 y justicia todos sus días (aunque sigan siendo miserables pecadores,
 haciendo lo que no deben hacer, etc.). ¿Puede este correr para atrás y para adelante,
-que en un momento se dice una cosa y en otro todo lo contrario,
+en el que en un momento se dice una cosa y en otro todo lo contrario,
 ser un servicio aceptable para el Dios que escudriña el corazón,
 prueba la mente y requiere la verdad en lo íntimo?
 Y cuando todos repiten en voz alta las experiencias del salmista real,
@@ -403,7 +401,7 @@ Pues si las palabras de la boca no son la expresión del
 lenguaje real y conocido por experiencia del corazón,
 por muy excelentes que sean, no son palabras que brotan de la verdad,
 sino palabras falsas en la boca de los que las pronuncian.
-¡Espero que un poco de consideración seria convenza de esto!
+¡Espero que un poco de consideración seria los convenza de esto!
 
 Ahora, con respecto a la costumbre o práctica de cantar,
 tengo algunas observaciones que hacer.
@@ -528,7 +526,7 @@ Si la cruz es verdaderamente llevada,
 se elimina todo egoísmo y autocomplacencia,
 y se evidencian más los frutos del Espíritu en la seriedad
 y solemnidad de la verdadera profesión cristiana.
-¡Qué el Señor haga que estas cosas calen cada corazón,
+¡Que el Señor haga que estas cosas calen cada corazón,
 para que se experimente la necesidad de ofrecerle un sacrificio aceptable,
 del cual se dice en más de una ocasión, que es un espíritu contrito y humillado!
 
@@ -537,19 +535,19 @@ Entiendo este '`regocijar,`' como el resultado de una consciencia
 agradecida por la experiencia de las misericordias del Señor,
 y como una manifestación de alabanzas a Él,
 no sólo con nuestros labios sino con nuestras vidas.
-¡Oh, amigos míos, vuélvanse hacia sus propios corazones.
+¡Oh, amigos míos, vuélvanse hacia sus propios corazones!
 "`He aquí,`" dice Cristo, "`el reino de Dios dentro de vosotros está.`"^
 footnote:[Lucas 17:21, RV1602P]
-No busquen fuera lo que estoy convencido que únicamente se encuentra dentro.
+No busquen fuera lo que, estoy convencido, únicamente se encuentra dentro.
 No es el mucho oír o el mucho hablar lo que trae verdadera paz al alma,
 porque el oído nunca se satisface de oír. ¿No vemos profesantes
 del cristianismo corriendo de aquí para allá,
-creyendo que cuánto más oigan, mejores serán,
+creyendo que cuanto más oigan, mejores serán,
 y rodeándose de las teas que ellos mismos encendieron?
 Pero, ¿qué les dice el Señor? "`En dolor seréis sepultados.`"^
 footnote:[Isaías 50:11]
 Estoy completamente convencido,
-de que por falta de mirar hacia el interior y no esperar sentir
+de que por no mirar hacia el interior ni esperar sentir
 el poder del Señor ahí (juzgando y sometiendo el pecado),
 hay tanta charla, tanto espectáculo externo,
 pero lo espiritual está casi ausente en las vidas y conversaciones de las personas.
@@ -588,7 +586,7 @@ pero han negado su poder.`"^
 footnote:[2 Timoteo 3:5 LBLA]
 Ahora, sería bueno que consideren, en qué se puede conocer el poder de la piedad,
 sino en el dominio sobre su adversario, el cual es el pecado.
-Los que niegan la posibilidad de que el pecado puede ser sometido,
+Los que niegan la posibilidad de que el pecado pueda ser sometido,
 ¿acaso no niegan el poder de la piedad?
 
 A menudo me he preguntado,
@@ -609,7 +607,7 @@ footnote:[Romanos 12:1]
 Los profesantes cristianos hablan mucho de la sangre de Cristo;
 es un tema frecuente en sus bocas,
 pero cuánto han experimentado de la naturaleza y efectos de esta;
-¡qué sus propias confesiones testifiquen!
+¡que sus propias confesiones testifiquen!
 El apóstol declara que "`la sangre de Jesucristo su Hijo nos limpia de todo pecado.`"^
 footnote:[1 Juan 1:7]
 Ahora, cómo pueden estar limpios de todo pecado,
@@ -618,7 +616,7 @@ etc.;`" lo dejo a la consideración de la mente que discierne.
 
 Me propongo ahora, responder algunas objeciones a esta importante verdad,
 y comentar algunos pasajes de las Escrituras, con los que,
-los que niegan la posibilidad de que el pecado puede ser sometido,
+los que niegan la posibilidad de que el pecado pueda ser sometido,
 hacen el esfuerzo por cubrirse.
 
 La primera objeción tiene que ver con la Escritura que dice:
@@ -757,8 +755,8 @@ footnote:[Hechos 15:9]
 y vence al mundo.^
 footnote:[1 Juan 5:4]
 Entonces,
-cuál fe tienen los que dicen que están "`atados y encadenados con la cadena de sus pecados,
-que son miserables pecadores sin salud espiritual en ellos,`" etc.
+¿cuál fe tienen los que dicen que están "`atados y encadenados con la cadena de sus pecados,
+que son miserables pecadores sin salud espiritual en ellos,`" etc.?
 El árbol es conocido por sus frutos.
 
 He escuchado las palabras de nuestro Señor a los que sanó de enfermedades:
@@ -810,10 +808,10 @@ footnote:[Gálatas 6:7]
 cualquiera que sea su opinión, conocimiento o fe.
 En otro lugar él dice, que aunque un hombre tenga todo el conocimiento,
 entienda todos los misterios y tenga toda la fe, incluso para mover montañas,
-aun así no podría ser nada.^
+aun así podría no ser nada.^
 footnote:[1 Corintios 13:2]
 
-Por lo tanto, sería prudente tener cuidado de insistir en la autoridad de las Escrituras,
+Por lo tanto, sería prudente tener cuidado de no insistir en la autoridad de las Escrituras
 mientras que la vida y la conducta no son acordes con ellas.
 Recuerden las palabras de nuestro Señor a algunos de los antiguos:
 "`Ustedes examinan las Escrituras porque piensan tener en ellas la vida eterna.
@@ -826,7 +824,7 @@ como para pensar que tenían vida eterna en ellas),
 no iban a Cristo, de quien ellas testificaban, el Único que era y es,
 tanto la vida como la luz de los hombres.^
 footnote:[Juan 1:4]
-Por esta razón, sería bueno tener cuidado de poner la letra, el testimonio,
+Por esta razón, sería bueno tener cuidado de no poner la letra, el testimonio,
 la declaración con respecto a un objeto, en el lugar del objeto mismo,
 porque nuestro Señor no dijo que las Escrituras fueran el camino,
 sino "`Yo soy el camino, y la verdad, y la vida; nadie viene al Padre, sino por mí.`"^
@@ -848,7 +846,7 @@ ser conocidas por medio del Espíritu de Dios.^
 footnote:[1 Corintios 2:11]
 Ellas son locura para el hombre natural.
 Por tanto,
-creo que debemos tener cuidado en la manera de como intentamos comprender las verdades
+creo que debemos tener cuidado en cómo intentamos comprender las verdades
 que están contenidas en las Escrituras mediante nuestro propio entendimiento;
 más bien debemos estar dispuestos, como recomienda el apóstol, a hacernos "`ignorantes,
 para que lleguemos a ser sabios.`"^
@@ -876,7 +874,7 @@ En el catecismo se dice con respecto a este, que el niño en el bautismo,
 Que cada persona sensata solemnemente se pregunte,
 si realmente cree que esa ordenanza produzca tales efectos.
 Si es posible que alguien piense así,
-sus ideas de la regeneración y de la iglesia de Cristo difieren ampliamente de la mías.
+sus ideas de la regeneración y de la iglesia de Cristo difieren ampliamente de las mías.
 
 Consideremos también lo que se les enseña a las personas a prometer en esta ceremonia:
 '`A renunciar al diablo y a todas sus obras,
@@ -944,7 +942,7 @@ que debían ser partido y derramada para la remisión de pecados.
 Pero dado que definitivamente hay una diferencia
 muy esencial entre la señal y la cosa señalada,
 consideremos un poco cuál es de mayor consecuencia, o si ambas son obligatorias.
-Espero que nadie a quienes me dirijo niegue que Cristo era y es, verdaderamente,
+Espero que nadie a quien me dirijo niegue que Cristo era y es, verdaderamente,
 la sustancia y antitipo de cada tipo y figura bajo la dispensación ceremonial de Moisés.
 Y puesto que esta es una de esas figuras que representan la muerte de Cristo;
 ahora que la sustancia ha venido y el tipo se ha cumplido,
@@ -966,7 +964,7 @@ footnote:[Hechos 15:5]
 Por tanto, me parece que aquellos a quienes Pablo les escribió, todavía no sabían,
 en un sentido espiritual, de la venida de Cristo; o sea,
 de Su aparición espiritual en sus corazones.
-Y parece que Lucas infiere un caso similar en Hechos 19:2,
+Y parece que Lucas infiere un caso similar en Hechos 19:2-3,
 donde habla de algunos que habían sido bautizados con el bautismo de Juan,
 que es de agua, pero ni siquiera habían oído si había un Espíritu Santo,
 la manera prometida de Su venida otra vez, mencionada en Juan 16:7,
@@ -980,14 +978,14 @@ El pan que partimos, ¿no es la comunión del cuerpo de Cristo?`"^
 footnote:[1 Corintios 10:15-16]
 ¿Puede suponerse que él alude aquí al pan y al vino externos?
 Porque si lo hizo, entonces todos los que participan de esa ceremonia externa,
-quienquiera que sean o lo que sean, pueden tener comunión con Cristo.
+sean quienes sean o lo que sean, pueden tener comunión con Cristo.
 Esto, de seguro, sería unir luz con tinieblas, a Cristo con Belial,
 justicia con injusticia,
 en oposición directa a la clara declaración del apóstol a las mismas personas.^
 footnote:[2 Corintios 6:15]
 En otra parte dice: "`No podéis beber la copa del Señor, y la copa de los demonios;
 no podéis participar de la mesa del Señor, y de la mesa de los demonios.`"^
-footnote:[1 Corintios 10:20]
+footnote:[1 Corintios 10:21]
 Ahora bien, es muy obvio que cualquiera puede participar del pan y del vino externos,
 por tanto,
 esas no pueden ser la copa ni la mesa del Señor. Y lo que se registra
@@ -1023,7 +1021,7 @@ No en el pan ni en el vino externos, porque "`El espíritu es el que da vida;
 la carne para nada aprovecha`" (vers.
 63).
 
-Creo que hay entre los que me dirijo,
+Creo que hay entre aquellos a quienes me dirijo
 algunos que son conscientes de la necesidad de esta comunión espiritual,
 y que están verdaderamente deseosos de participar de ella.
 ¡Lejos está de mí herir a alguno de estos!
@@ -1051,7 +1049,7 @@ viendo que la cosa señalada en ambas es de igual obligación.
 
 Además, es digno de observar, que el amado discípulo Juan, en su relato de esa noche,
 no hace la menor mención del pan ni del vino,
-pero es muy específico cuando da cuenta de que nuestro Señor lavó los pies de Sus discípulos.
+sino que es muy específico cuando da cuenta de que nuestro Señor lavó los pies de Sus discípulos.
 Ahora, ¿por qué no es guardada __esa__ ceremonia en la iglesia de hoy,
 pues parece incluso más particularmente prescrita que la otra?
 Pues Cristo dice: "`Vosotros me llamáis Maestro, y Señor; y decís bien, porque lo soy.
@@ -1105,7 +1103,7 @@ __Segundo,__ que el pan y el vino externos eran parte de la dispensación ceremo
 los cuales no fueron ni mandados como ordenanza,
 ni practicados por los gentiles en general, en los días de los apóstoles.
 Y yo añadiría, que si efectivamente hubieran sido una ordenanza necesaria,
-o en otras palabras, si fueran lo que muchos afirman que es,
+o, en otras palabras, si fueran lo que muchos afirman que son,
 entonces los efectos serían evidentes.
 Porque nuestro Señor dijo: "`El que come mi carne y bebe mi sangre, tiene vida eterna.`"^
 footnote:[Juan 6:54]
@@ -1123,7 +1121,7 @@ no tenéis vida en vosotros`"^
 footnote:[Juan 6:53]), entonces,
 ciertamente es de gran importancia conocer correctamente cuál es la verdadera cena.
 
-No tengo duda de que hay quienes que, con corazón sincero y recto,
+No tengo duda de que hay quienes, con corazón sincero y recto,
 continúan con el uso de la señal externa; ¡y lejos está de mí juzgarlos!
 Sólo tengo una advertencia que dar en amor, que donde se guarda una señal,
 sea como para el Señor y no para los hombres.^
@@ -1149,7 +1147,7 @@ medios de gracia y la ordenanza de Dios,`' sino,
 en gran medida, invención e imaginación del hombre,
 al estar equivocada tanto en principio como en práctica.
 En principio,
-porque ustedes han sido enseñados que no deben esperar libertad del pecado en esta vida,
+porque se les ha enseñado que no deben esperar libertad del pecado en esta vida,
 mientras las Escrituras unánimemente testifican lo contrario.
 En práctica, porque adoran en sus propias voluntades,
 y enseñan como doctrina mandamientos de hombres (contra
@@ -1166,7 +1164,7 @@ Sin embargo, puede ser bueno recordar, y que permanece como una verdad inmutable
 que "`el sacrificio de los impíos es abominación`"^
 footnote:[Proverbios 21:27]
 para el Señor. Aunque nos distraigamos con la vana idea de que todo está bien,
-creo con certeza, que para ofrecer un sacrifico o un servicio aceptable,
+creo con certeza, que para ofrecer un sacrificio o un servicio aceptable,
 debemos conocer (conocer por experiencia), que hemos sido "`lavados, santificados,
 justificados en el nombre del Señor Jesús, y por el Espíritu de nuestro Dios.`"^
 footnote:[1 Corintios 6:11]
@@ -1234,12 +1232,12 @@ Las palabras que testifican de esta verdad son repetidamente
 expresadas por todos los profesantes del cristianismo,
 aunque la __verdad__ de esta, la __realidad__ de esta, parece muy poco conocida.
 ¿Acaso no leen con frecuencia: "`Habitaré y andaré entre ellos, y seré su Dios,
-y ellos serán mi pueblo.`"^
-footnote:[2 Corintios 6:16]
+y ellos serán mi pueblo`"^
+footnote:[2 Corintios 6:16]?
 "`El que me ama,`" dijo nuestro Señor, "`mi palabra guardará; y mi Padre le amará,
 y vendremos a él, y haremos morada con él.`"^
 footnote:[Juan 14:23]
-El Consolador "`el Espíritu de verdad,`" que procede del Padre, dijo,
+Del Consolador, "`el Espíritu de verdad,`" que procede del Padre, dijo:
 "`mora con vosotros, y estará en vosotros.`"^
 footnote:[Juan 14:17]
 "`¿O no os conocéis a vosotros mismos, que Jesucristo está en vosotros,
@@ -1250,7 +1248,8 @@ footnote:[1 Corintios 6:19]
 
 Yo podría multiplicar las citas de las Escrituras
 para probar esta gran e importante verdad,
-pero estoy consciente de que a los que me dirijo están bien familiarizados con las palabras.
+pero estoy consciente de que aquellos a quienes me dirijo
+están bien familiarizados con las palabras.
 Ustedes leen con frecuencia: "`Cristo en vosotros, la esperanza de Gloria,`"^
 footnote:[Colosenses 1:27]
 bajo varias figuras y tipos.
@@ -1360,7 +1359,7 @@ mientras ellos aún puedan persuadirse de que es seguro retenerlas.
 Mis amigos, hablo por experiencia,
 y fervientemente les recomiendo que se vuelvan a esta luz interior,
 de todos los "`aquí está`" y "`allí está,`" de las varias apariencias,
-señales y sombras establecidas por la voluntad y sabiduría de los hombre
+señales y sombras establecidas por la voluntad y sabiduría de los hombres
 en los tiempos de oscuridad y apostasía. Vuélvanse a Cristo en el interior,
 la esperanza de gloria, el verdadero fundamento,
 la roca contra la que (si permanecemos fielmente en ella)
@@ -1413,7 +1412,7 @@ No tenemos razón para suponer que hayan usado alguna forma preparada de palabra
 ni que hablaran cuándo o dónde escogieran, más bien,
 se nos habla con frecuencia de cómo viajaban o se
 quedaban de acuerdo a lo que les indicaba el Espíritu;
-ver Hechos 8:29; 19:8; etc.
+ver Hechos 8:29; 16:6-7; etc.
 Tampoco debemos suponer que esta influencia y dirección
 del Espíritu se limitó a un período específico de tiempo;
 porque nuestro Señor dijo: "`He aquí yo estoy con vosotros todos los días,
@@ -1434,7 +1433,7 @@ footnote:[Juan 4:24]
 y las influencias y movimientos del Espíritu (tan absolutamente necesarios,
 que no se puede efectuar ninguna adoración aceptable
 sin ellos) no están a nuestras órdenes.
-¡Cuán apropiado, sí, cuán necesario es entonces, una humilde,
+¡Cuán apropiado, sí, cuán necesaria es entonces una humilde,
 silenciosa y dependiente espera en Aquel que es el único que puede ministrar esta ayuda!
 Allí se experimenta la verdadera preparación del corazón,
 para recibir lo que Él (el que escudriña el corazón y el único que conoce
@@ -1446,7 +1445,7 @@ o instrumentalmente, por medio de cualquiera que a Él le plazca designar.
 footnote:[Isaías 40:31 LBLA]
 Es la creencia profesa de la mayoría de las asambleas religiosas,
 que es bueno esperar en el Señor. Pero creo que un poco de seria consideración,
-puede determinar a quienes se aplica esta promesa en Isaías. ¿Se aplica a aquellos que,
+puede determinar a quiénes se aplica esta promesa en Isaías. ¿Se aplica a aquellos que,
 en solemne y humilde silencio,
 esperan sentir las influencias del Espíritu que instruyen
 y habilitan qué ofrecer y cuándo hacerlo,
@@ -1474,7 +1473,7 @@ para no ser como los que ofrecieron "`sacrificio de necios.`"
 "`ni tu corazón se apresure a proferir palabra delante de Dios;
 porque Dios está en el cielo, y tú sobre la tierra; por tanto,
 sean pocas tus palabras.`"^
-footnote:[Eclesiastés 5: 1-2]
+footnote:[Eclesiastés 5:1-2]
 Y, "`porque separados de mí,`" dijo nuestro bendito Señor, "`nada podéis hacer.`"^
 footnote:[Juan 15:5]
 
@@ -1489,7 +1488,7 @@ de humana elocuencia sin la ayuda del Espíritu?
 ¿Acaso no son como metal que resuena, o címbalo que retiñe? Nuestro Señor dijo:
 "`Y orando, no uséis vanas repeticiones, como los gentiles,
 que piensan que por su palabrería serán oídos.`"^
-footnote:[Mateo 6: 7]
+footnote:[Mateo 6:7]
 Me temo que este consejo es muy aplicable,
 no sólo a los que usan oraciones formales y prescritas,
 sino también a los muchos que favorecen las actuaciones improvisadas,
@@ -1499,7 +1498,7 @@ idea repetidamente condenada en las Escrituras de Verdad.
 El apóstol después de decir que nosotros no sabemos qué pedir, agrega:
 "`El Espíritu mismo intercede por nosotros con gemidos indecibles.`"
 Cristo llamó hipócritas a los que oraban para ser vistos por los hombres,
-y ordenó a Sus discípulos a orar en secreto al Padre que ve en lo secreto.^
+y ordenó a Sus discípulos orar en secreto al Padre que ve en lo secreto.^
 footnote:[Mateo 6:5-6]
 El apóstol también recomienda orar "`en todo tiempo
 con toda oración y súplica en el Espíritu.`"^
@@ -1512,10 +1511,10 @@ A partir de todo esto,
 creo que debe quedar claro que puede haber verdadera oración sin palabras,
 y que puede haber palabras sin verdadera oración. No hay
 duda de que algunos poseen habilidades considerables,
-un flujo de palabras listo, una oratoria agradable y elocuente,
-que pueden hablar en cualquier momento que lo deseen y decir lo que he oído que
+un flujo de palabras listo y una oratoria agradable y elocuente,
+y que pueden hablar en cualquier momento que lo deseen y decir lo que he oído que
 llaman '`una excelente oración,`' sin esperar sentir la única influencia que
-puede capacitar a '`orar con el Espíritu y con el entendimiento.`'^
+puede capacitarlos para '`orar con el Espíritu y con el entendimiento.`'^
 footnote:[1 Corintios 14:15]
 Pero aunque tales ejercicios pueden producir una emoción temporal,
 tanto en el que habla como en el que oye,
@@ -1587,13 +1586,13 @@ ni a ningún hombre o grupo de hombres en particular.
 Y ya que el apóstol declaró:
 "`Pero a cada uno le es dada la manifestación del Espíritu para provecho,`"^
 footnote:[1 Corintios 12:7]
-creo que no hay nadie que no tenga una porción suficiente, la cual,
-si se atiende apropiadamente, los dirigirá a las sendas del verdadero juicio.
+creo que toda persona que ha llegado a la edad de discernimiento recibe una porción suficiente,
+la cual, si se atiende apropiadamente, la dirigirá a las sendas del verdadero juicio.
 La Palabra, o sea, la Palabra de vida eterna, está cerca de todos, por tanto,
 nadie necesita buscar instrucción en los hombres; sino que la misma unción,
 si la mente se dirige simple y sin reservas a ella,
 enseña todas las cosas y es verdadera.^
-footnote:[1 Juan 2:7]
+footnote:[1 Juan 2:27]
 ¿Acaso hay alguien que no haya sentido Sus reprimendas
 secretas por el mal y Su aprobación por el bien?
 Y teniendo (agradecidamente) un grado de experiencia
